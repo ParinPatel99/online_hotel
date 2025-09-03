@@ -1,0 +1,93 @@
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    height:100px;
+    width:100vw; 
+    padding:10px;
+    background-color:white;
+    height:40px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+  }
+
+  #name{
+    color:darkblue;
+    font-weight: bolder;
+    font-size:30px;
+    font-family:'Times New Roman', Times, serif;
+  }
+  input[type="button"]{
+    border:none;
+    padding:5px;
+    background-color: white;
+    font-size: 20px;
+    color:darkblue;
+    font-family:'Times New Roman', Times, serif;
+}
+input[type="button"]:hover{
+    background-color:darkblue;
+    color:white;
+    transform: scale(1.05);
+    cursor: pointer;   
+    border-radius: 3px; 
+  }
+  .nav-links {
+    margin-right:50px;
+    /* margin-inline-end: 20px; */
+    display: flex;   /* Makes buttons stay in one row */
+    gap: 25px;       /* Space between buttons */
+  }
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items:center;  
+    height:100vh;    
+}
+.form{
+    background: #fff;
+    border: 2px solid ;
+    padding: 30px;
+    border-radius: 10px;
+    border-color: #ccc;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+table{
+    width:100%;
+    
+}
+td{
+    padding:10px;
+}
+input{
+    padding:8px;
+    width:100%;
+    border:1px solid #ccc;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: darkblue;
+    border: none;
+    color: white;
+    font-size: 16px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: darkblue;
+    transform:  scale(1.1);
+} 
+p{
+    text-align: center;
+    margin-top:20px;
+}
